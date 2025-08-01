@@ -1,0 +1,185 @@
+XO, [8/1/2025 12:59 PM]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wide Chemicals</title>
+  <style>
+    /* Reset and global styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; 
+      padding: 0;
+      background: black;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Background animation container */
+    .background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    /* Chemical particle style */
+    .chemical {
+      position: absolute;
+      color: rgba(0, 255, 255, 0.3);
+      font-size: 24px;
+      animation: float 15s linear infinite;
+    }
+
+    /* Floating animation */
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+      }
+      20% { opacity: 1; }
+      100% {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: cyan;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      animation: fadeInUp 1.5s ease;
+    }
+    h1, h2 {
+      color: cyan;
+    }
+    .slogan {
+      font-style: italic;
+      font-size: 18px;
+      margin-top: -10px;
+    }
+    .services {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .service {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0,255,255,0.4);
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    @media(max-width: 600px) {
+      .services {
+        flex-direction: column;
+        align-items: center;
+      }
+      .service {
+        width: 90%;
+      }
+    }
+
+    /* Fade animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Animated chemical background -->
+  <div class="background">
+    <div class="chemical" style="left:10%; animation-delay: 0s;">H₂O</div>
+    <div class="chemical" style="left:30%; animation-delay: 2s;">NaCl</div>
+    <div class="chemical" style="left:50%; animation-delay: 4s;">C₆H₁₂O₆</div>
+    <div class="chemical" style="left:70%; animation-delay: 6s;">H₂SO₄</div>
+    <div class="chemical" style="left:90%; animation-delay: 8s;">O₂</div>
+    <div class="chemical" style="left:20%; animation-delay: 10s;">CH₄</div>
+    <div class="chemical" style="left:40%; animation-delay: 12s;">CO₂</div>
+    <div class="chemical" style="left:60%; animation-delay: 14s;">NH₃</div>
+  </div>
+
+  <header>
+    <h1>WIDE CHEMICALS</h1>
+    <p class="slogan">CHEMICALS WITHOUT BORDERS</p>
+    <nav>
+      <a href="#welcome">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="welcome">
+    <h2>Welcome to Wide Chemicals</h2>
+    <p>We are your trusted partner in the import of high-quality chemicals. Our commitment is to deliver safe, reliable, and innovative chemical products for all industries.</p>
+  </section>
+
+XO, [8/1/2025 12:59 PM]
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Importer</h3>
+        <p>Specializing in importing a wide range of chemical products from around the world to meet your needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Wide Chemicals was established in the Gregorian calendar year 2021. Since then, we have been dedicated to sourcing and delivering top-quality chemicals with a focus on safety and customer satisfaction.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Address: Sehalete Meherete</p>
+    <p>📞 Phone: 0982070521 | 0712070521</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Wide Chemicals. All rights reserved.
+  </footer>
+</body>
+</html>
